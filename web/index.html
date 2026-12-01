@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>门口姿势搭档</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">办公室门口</p>
+        <h1>换个姿势，召唤一个搭档</h1>
+      </div>
+    </header>
+    <p id="source" class="source">正在连接画面…</p>
+
+    <section class="stage">
+      <img id="view" alt="实时画面" src="/stream.mjpg">
+    </section>
+
+    <section class="facts" aria-live="polite">
+      <article>
+        <span>你的姿势</span>
+        <strong id="user-pose">—</strong>
+      </article>
+      <article>
+        <span>搭档</span>
+        <strong id="buddy">还没有</strong>
+      </article>
+      <article>
+        <span>它的姿势</span>
+        <strong id="buddy-pose">—</strong>
+      </article>
+      <article>
+        <span>互动</span>
+        <strong id="score">0</strong>
+      </article>
+    </section>
+    <p id="line" class="line">换一个姿势，画面里会站出一个搭档。</p>
+  </main>
+  <script src="/main.js"></script>
+</body>
+</html>
